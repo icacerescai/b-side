@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 2.8.2
+
+### Fixed
+
+- **The native helper downloads from `github.com/icacerescai/b-side`.** 2.8.1 still asked for it at the
+  account's former address and got it only through GitHub's redirect. Nothing else changes in how the
+  plugin works, and the helper is the same build.
 
 ### Changed
 

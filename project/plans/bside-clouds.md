@@ -93,7 +93,7 @@ re-checked at Google's pages by this Worker. No account was created, used or ask
 - [x] Home page and privacy policy (en, es) in `site/`, reviewed by Codex for truth against the code.
 - [x] Published `site/` on GitHub Pages (owner's GO 2026-11-29): branch `gh-pages` (commit 1a7a96d,
       built from site/ at ed27002 plus docs/icon.png and docs/hero.webp), Pages source gh-pages /,
-      https://icaceresc.github.io/b-side/ (index, privacy, es/, es/privacy: HTTP 200). Codex review
+      https://icacerescai.github.io/b-side/ (index, privacy, es/, es/privacy: HTTP 200). Codex review
       of ed27002: no blocking or important finding (minor: name OneDrive's sign-in and download hosts).
       To update: rebuild gh-pages from site/ the same way.
 - [x] DJ and Google Drive (decided by the Strategic Companion for the owner, 2026-11-29, reversible):

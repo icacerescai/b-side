@@ -87,7 +87,7 @@ Phase 1
       36564d9, a3fc8ee; the reviewer's last answer on a3fc8ee: no blocking or important finding open.
       241 tests pass; live regression on AIMP (also starting from AIMP closed: 4.3 s, muted).
 - [x] PR #34 merged as abf90b0 (CI green); annotated tag `v2.5.0`, tag CI run 46210939058 green
-      (pins ok); release https://github.com/icaceresc/b-side/releases/tag/v2.5.0 with
+      (pins ok); release https://github.com/icacerescai/b-side/releases/tag/v2.5.0 with
       `bside-helper-x64.exe`, `bside-helper-arm64.exe`, `SHA256SUMS` from that run (`sha256sum -c` OK,
       `native/pins.mjs` ok). Catalog: `status.json` `icaceresc/b-side` `listed`, ref `v2.5.0`;
       `orca-catalog.json` release 2.5.0, commit abf90b0, contentHash ee3c0399... (equal to the

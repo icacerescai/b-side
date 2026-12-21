@@ -24,7 +24,7 @@ music in public material.
 ## Decisions (A2, the Worker's)
 
 - `src/native-helper.mjs`: fixed URL
-  `https://github.com/icaceresc/b-side/releases/download/v{version}/bside-helper-{arch}.exe`
+  `https://github.com/icacerescai/b-side/releases/download/v{version}/bside-helper-{arch}.exe`
   (version from the manifest), HTTPS only (a redirect off HTTPS is refused), 8 MB cap, 120 s
   timeout; saved to `%LOCALAPPDATA%\B-Side\helper\{version}` (B-Side's own folder, beside
   `cache` and `queue`) through a `.part` file; runs only with the SHA-256 in `PINNED_SHA256`; a
