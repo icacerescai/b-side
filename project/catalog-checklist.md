@@ -78,3 +78,9 @@ Sources:
 |---|---|---|
 | New icon, cover, screenshots and hero with the sidebar's record in two halves | Sizes and formats above; no imitation of Orca's trust badges; demo content only | `orca plugin validate .` and `orca plugin check .` ok; tree 3.76 MB of 5 MB, images 1.73 MB of 3 MB; invented artists and generated covers |
 | README, guides and manifest texts brought to 2.8 | Says Windows only and AIMP; not affiliated with AIMP or Orca | no capability, setting or code changed since 2.8.0; the helper's pins are the same |
+
+## 2.8.2 recheck (2026-12-21)
+
+| Change | Criterion | B-Side |
+|---|---|---|
+| The native helper downloads from `github.com/icacerescai/b-side` (2.8.1 used the former account name and relied on GitHub's redirect); `install.ps1` handles both plugin keys | Safe code; says what it downloads | `orca plugin validate .` and `orca plugin check .` ok; no capability or setting changed; the helper's build and pins are the same as 2.8.1 |

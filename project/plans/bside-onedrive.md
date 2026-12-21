@@ -91,7 +91,7 @@ Token handling needs an independent security review by another agent (aiews-cybe
       code F6NHMLFD and the link www.microsoft.com/link; the owner approved it; the chooser opened,
       Música › Hi-Fi Collection › Use this folder: 642 tracks, "Up to date" in 14 s (shot).
 - [x] Release: PR #26 CI green (lint, native, tests x64 and arm64, attest), merged as 311ea5c; tag
-      `v2.4.0` CI run 45170063682 green; release https://github.com/icaceresc/b-side/releases/tag/v2.4.0
+      `v2.4.0` CI run 45170063682 green; release https://github.com/icacerescai/b-side/releases/tag/v2.4.0
       with `bside-helper-x64.exe`, `bside-helper-arm64.exe` and `SHA256SUMS` from that run
       (`sha256sum -c` OK, `native/pins.mjs` ok: the same bytes as 2.3.3). Branch deleted after this
       closing PR.
